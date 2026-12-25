@@ -1,16 +1,27 @@
-## Hi there 👋
+# Saanvi J Shetty
 
-<!--
-**Saanvi2305/Saanvi2305** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Science and Engineering Student
 
-Here are some ideas to get you started:
+I am an undergraduate student interested in software engineering, backend development, and applied artificial intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy understanding how software systems work, solving programming problems, and building applications that address practical problems.
+
+### Technical Skills
+
+- **Programming:** Python, C, C++
+- **Backend Development:** FastAPI, REST APIs
+- **Databases:** PostgreSQL, MongoDB
+- **Tools:** Git, GitHub, VS Code, Postman
+- **Areas of Interest:** Data Structures and Algorithms, Backend Engineering, Machine Learning, System Design,AI
+
+### Current Focus
+
+- Strengthening problem-solving and data structures fundamentals.
+- Building backend applications and working with databases.
+- Exploring retrieval-augmented generation and AI engineering.
+- Learning software architecture and system design.
+
+### Connect
+
+- GitHub: https://github.com/Saanvi2305
+- Email: saanvijshetty@gmail.com
